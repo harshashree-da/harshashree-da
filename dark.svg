@@ -20,7 +20,7 @@
 
     <linearGradient id="name-grad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="55%" stop-color="#E0F2FE"/>
+      <stop offset="55%" stop-color="#E0F2FE"/> 
       <stop offset="100%" stop-color="#C4B5FD"/>
     </linearGradient>
 
