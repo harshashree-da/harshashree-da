@@ -3,7 +3,7 @@
     <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#060B17"/>
       <stop offset="50%" stop-color="#0A101F"/>
-      <stop offset="100%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0F172A"/> 
     </linearGradient>
 
     <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
